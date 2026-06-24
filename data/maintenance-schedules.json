@@ -1,0 +1,353 @@
+{
+  "models": [
+    {
+      "make": "Toyota",
+      "model": "Camry",
+      "years": "2018-2024 (XV70)",
+      "engine_note": "2.5L 4-cyl (A25A-FKS) or 3.5L V6; 0W-16 full synthetic",
+      "intervals": {
+        "oil_change": "10,000 mi / 12 mo (synthetic); severe (short trips, dusty) 5,000 mi / 6 mo",
+        "tire_rotation": "Every 5,000 mi",
+        "brake_fluid": "Inspect regularly; replace ~every 3 yr",
+        "engine_air_filter": "~30,000-40,000 mi",
+        "cabin_air_filter": "~15,000-30,000 mi or annually",
+        "transmission_fluid": "8-speed auto is 'fill for life'; severe-use drain-and-fill ~60,000 mi",
+        "coolant": "First change 100,000 mi / 10 yr, then every 50,000 mi (Toyota SLLC)",
+        "spark_plugs": "Iridium, ~120,000 mi",
+        "timing_belt_or_chain": "Timing CHAIN — no scheduled replacement",
+        "major_service_milestones": "30k: filters, rotate, inspect. 60k: trans drain-and-fill (severe). 100k: coolant + plugs."
+      },
+      "model_specific_note": "Very low-maintenance. Follow the severe schedule if mostly short trips. Hybrid adds inverter coolant checks but no extra oil burden.",
+      "source": "Toyota owner's warranty & maintenance guide",
+      "confidence": "high"
+    },
+    {
+      "make": "Toyota",
+      "model": "Corolla",
+      "years": "2020-2024 (E210)",
+      "engine_note": "2.0L or 1.8L 4-cyl; 0W-16 full synthetic",
+      "intervals": {
+        "oil_change": "10,000 mi / 12 mo synthetic (normal); 5,000 mi / 6 mo severe",
+        "tire_rotation": "Every 5,000 mi",
+        "brake_fluid": "Inspect regularly; replace ~every 3 yr",
+        "engine_air_filter": "~30,000 mi",
+        "cabin_air_filter": "~15,000-30,000 mi or annually",
+        "transmission_fluid": "CVT (Direct-Shift) — long-life/inspect; drain-and-fill ~60,000 mi under severe use",
+        "coolant": "First 100,000 mi / 10 yr, then every 50,000 mi",
+        "spark_plugs": "Iridium ~120,000 mi",
+        "timing_belt_or_chain": "Timing CHAIN — no scheduled replacement",
+        "major_service_milestones": "30k/60k filter + inspection; 100k coolant + plugs."
+      },
+      "model_specific_note": "CVT-equipped (gas) — a proactive CVT fluid change extends life even though Toyota lists it as inspect-only.",
+      "source": "Toyota owner's maintenance guide",
+      "confidence": "high"
+    },
+    {
+      "make": "Toyota",
+      "model": "RAV4",
+      "years": "2019-2024 (XA50)",
+      "engine_note": "2.5L 4-cyl Dynamic Force; 0W-16 full synthetic",
+      "intervals": {
+        "oil_change": "10,000 mi / 12 mo synthetic normal; 5,000 mi / 6 mo severe",
+        "tire_rotation": "Every 5,000 mi",
+        "brake_fluid": "Inspect; replace ~every 3 yr",
+        "engine_air_filter": "~30,000 mi",
+        "cabin_air_filter": "~15,000-30,000 mi or annually",
+        "transmission_fluid": "8-speed auto (gas) long-life; drain-and-fill ~60,000 mi reasonable. Hybrid eCVT uses Toyota ATF WS, inspect",
+        "coolant": "100,000 mi / 10 yr first, then 50,000 mi. Hybrid inverter coolant ~150,000 mi / 15 yr.",
+        "spark_plugs": "Iridium, inspect ~60,000 mi, replace by ~120,000 mi",
+        "timing_belt_or_chain": "Timing CHAIN — no scheduled replacement",
+        "major_service_milestones": "30k/60k filters + inspection; 100k coolant + plugs."
+      },
+      "model_specific_note": "The hybrid is the volume seller and has a separate inverter-coolant item. Severe schedule applies to most suburban short-trip RAV4 use.",
+      "source": "Toyota RAV4 warranty & maintenance guide",
+      "confidence": "high"
+    },
+    {
+      "make": "Honda",
+      "model": "Civic",
+      "years": "2016-2025 (10th-11th gen)",
+      "engine_note": "1.5L turbo (oil-dilution prone) or 2.0L NA; 0W-20 full synthetic",
+      "intervals": {
+        "oil_change": "Honda Maintenance Minder (often ~7,500 mi). For the 1.5T do ~5,000 mi due to oil dilution.",
+        "tire_rotation": "Every 7,500 mi / with each Minder service",
+        "brake_fluid": "Every 3 yr regardless of mileage (Minder item)",
+        "engine_air_filter": "~30,000 mi (sooner if dusty)",
+        "cabin_air_filter": "~15,000-30,000 mi or annually",
+        "transmission_fluid": "CVT fluid (Honda HCF-2) — proactive change ~30,000-50,000 mi recommended",
+        "coolant": "First ~100,000-120,000 mi, then every ~60,000 mi (Honda Type 2)",
+        "spark_plugs": "~60,000-100,000 mi (1.5T often ~60k-80k)",
+        "timing_belt_or_chain": "Timing CHAIN (both engines) — no scheduled replacement",
+        "major_service_milestones": "30k filters; 60k plugs cluster; 100k coolant; CVT fluid proactively."
+      },
+      "model_specific_note": "The 1.5T has well-documented fuel/oil dilution, worst in cold-climate short-trip driving — change oil more often than the Minder suggests and watch for rising oil level / gas smell.",
+      "source": "Honda owner's manual + Maintenance Minder",
+      "confidence": "high"
+    },
+    {
+      "make": "Honda",
+      "model": "CR-V",
+      "years": "2017-2024 (5th-6th gen)",
+      "engine_note": "1.5L turbo (oil-dilution prone) or hybrid 2.0L; 0W-20 full synthetic",
+      "intervals": {
+        "oil_change": "Maintenance Minder (~7,500 mi); 1.5T ~5,000 mi due to dilution",
+        "tire_rotation": "Every 7,500 mi / each Minder service",
+        "brake_fluid": "Every 3 yr (Minder item)",
+        "engine_air_filter": "~30,000 mi",
+        "cabin_air_filter": "~15,000-30,000 mi or annually",
+        "transmission_fluid": "CVT (HCF-2), Minder-triggered; proactive ~30,000-50,000 mi",
+        "coolant": "First ~100,000-120,000 mi then ~60,000 mi",
+        "spark_plugs": "~100,000 mi (1.5T benefits from earlier ~60k-80k)",
+        "timing_belt_or_chain": "Timing CHAIN — no scheduled replacement",
+        "major_service_milestones": "30k filters; 60k inspection; 100k plugs + coolant."
+      },
+      "model_specific_note": "Same 1.5T oil-dilution caution as the Civic; subject of TSBs/class action in early years. The hybrid avoids the dilution concern.",
+      "source": "Honda owner's manual + Maintenance Minder; Honda TSBs",
+      "confidence": "high"
+    },
+    {
+      "make": "Honda",
+      "model": "Accord",
+      "years": "2018-2025 (10th-11th gen)",
+      "engine_note": "1.5L turbo or 2.0L turbo (10th gen) / hybrid; 0W-20 full synthetic",
+      "intervals": {
+        "oil_change": "Maintenance Minder (~7,500 mi); 1.5T ~5,000 mi due to dilution",
+        "tire_rotation": "Every 7,500 mi / each Minder service",
+        "brake_fluid": "Every 3 yr (Minder item)",
+        "engine_air_filter": "~30,000 mi",
+        "cabin_air_filter": "~15,000-30,000 mi or annually",
+        "transmission_fluid": "1.5T = CVT (HCF-2), proactive ~30k-50k; 2.0T = 10-speed auto, drain-and-fill ~60,000-90,000 mi",
+        "coolant": "First ~100,000-120,000 mi then ~60,000 mi",
+        "spark_plugs": "~60,000-100,000 mi (turbo earlier)",
+        "timing_belt_or_chain": "Timing CHAIN — no scheduled replacement",
+        "major_service_milestones": "30k filters; 60k plugs/trans; 100k coolant."
+      },
+      "model_specific_note": "Two very different drivetrains in the 10th gen: 1.5T+CVT vs 2.0T+10AT — maintenance differs (CVT fluid vs conventional ATF). Same 1.5T dilution note.",
+      "source": "Honda owner's manual + Maintenance Minder",
+      "confidence": "high"
+    },
+    {
+      "make": "Ford",
+      "model": "F-150",
+      "years": "2021-2024 (14th gen)",
+      "engine_note": "2.7L/3.5L EcoBoost V6, 5.0L V8 or 3.5L PowerBoost hybrid; 10-speed auto",
+      "intervals": {
+        "oil_change": "Intelligent Oil-Life Monitor, typically ~7,500-10,000 mi; severe/towing sooner",
+        "tire_rotation": "Every ~7,500-10,000 mi (with oil service)",
+        "brake_fluid": "Inspect; replace ~every 3 yr typical",
+        "engine_air_filter": "~30,000 mi",
+        "cabin_air_filter": "~20,000-30,000 mi",
+        "transmission_fluid": "10-speed: ~150,000 mi normal; severe/towing ~60,000 mi",
+        "coolant": "First ~100,000-105,000 mi then ~50,000 mi (long-life)",
+        "spark_plugs": "~100,000 mi (EcoBoost owners often ~60k-80k under boost)",
+        "timing_belt_or_chain": "Timing CHAIN (all engines) — no scheduled replacement",
+        "major_service_milestones": "30k air filter/inspection; 60k brakes/fluids; 100k plugs + coolant + trans (towing)."
+      },
+      "model_specific_note": "Towing/heavy hauling pushes you firmly onto the severe schedule — especially transmission fluid (drop to ~60k) and rear axle fluid. EcoBoost engines benefit from earlier plugs.",
+      "source": "Ford owner's manual / scheduled maintenance guide",
+      "confidence": "high"
+    },
+    {
+      "make": "Chevrolet",
+      "model": "Silverado 1500",
+      "years": "2019-2024 (T1XX)",
+      "engine_note": "5.3L/6.2L V8, 2.7L turbo-4 or 3.0L Duramax diesel; dexos1 Gen 3 synthetic",
+      "intervals": {
+        "oil_change": "Oil-Life Monitor, typically ~7,500 mi (range 5,000-7,500), min once / 12 mo",
+        "tire_rotation": "Every ~7,500 mi (with oil service)",
+        "brake_fluid": "Condition-based; replace ~every 5 yr typical",
+        "engine_air_filter": "Inspect ~22,500-45,000 mi, replace as needed",
+        "cabin_air_filter": "~22,500-45,000 mi",
+        "transmission_fluid": "Normal ~45,000 mi; severe (towing/hauling/heat) ~30,000 mi",
+        "coolant": "Dex-Cool ~150,000 mi / 5 yr",
+        "spark_plugs": "~97,500 mi (5.3L V8)",
+        "timing_belt_or_chain": "Timing CHAIN — no scheduled replacement",
+        "major_service_milestones": "Trans fluid 45k (or 30k severe); 97.5k plugs; 150k coolant."
+      },
+      "model_specific_note": "The transmission-fluid interval is unusually short (45k normal / 30k severe) vs other trucks — a real maintenance item. 5.3L uses AFM/DFM cylinder deactivation; many owners change oil strictly on time to reduce related issues.",
+      "source": "Chevrolet owner's manual / GM maintenance schedule",
+      "confidence": "high"
+    },
+    {
+      "make": "Nissan",
+      "model": "Altima",
+      "years": "2019-2024 (6th gen L34)",
+      "engine_note": "2.5L NA (PR25DD) or 2.0L VC-Turbo; 0W-20 synthetic; Xtronic CVT (NS-3)",
+      "intervals": {
+        "oil_change": "~5,000-7,500 mi / 6 mo; severe 5,000 mi / 6 mo",
+        "tire_rotation": "Every 5,000-7,500 mi",
+        "brake_fluid": "~Every 2 yr / 30,000 mi (verify by year)",
+        "engine_air_filter": "~30,000 mi",
+        "cabin_air_filter": "~15,000-30,000 mi or annually",
+        "transmission_fluid": "CVT (NS-3): listed inspect; replace ~60,000 mi severe. Strongly recommend ~30,000-60,000 mi given CVT history.",
+        "coolant": "First ~105,000-120,000 mi then per schedule (long-life)",
+        "spark_plugs": "Inspect ~60,000 mi, replace ~105,000 mi (NA); 2.0T sooner",
+        "timing_belt_or_chain": "Timing CHAIN — no scheduled replacement",
+        "major_service_milestones": "30k filters; 60k CVT (severe) + plug inspect; 105k+ plugs + coolant."
+      },
+      "model_specific_note": "Nissan Xtronic CVTs have a reliability reputation — proactive CVT fluid changes (~30k-60k) and keeping the CVT cool materially help. This is the #1 maintenance story for this model.",
+      "source": "NissanUSA maintenance schedule; CVT-reliability consensus",
+      "confidence": "high"
+    },
+    {
+      "make": "Jeep",
+      "model": "Wrangler",
+      "years": "2018-2024 (JL)",
+      "engine_note": "3.6L Pentastar V6, 2.0L turbo or 4xe PHEV; 0W-20 synthetic; 8-speed auto",
+      "intervals": {
+        "oil_change": "6,000 mi / 6 mo (or oil monitor); severe sooner",
+        "tire_rotation": "Every 6,000-8,000 mi",
+        "brake_fluid": "Replace ~every 2-3 yr",
+        "engine_air_filter": "~30,000 mi (sooner with off-road dust)",
+        "cabin_air_filter": "~30,000 mi or annually",
+        "transmission_fluid": "8-speed (ZF) ~60,000-120,000 mi; sooner if off-roading/towing",
+        "coolant": "Mopar OAT first ~100,000-150,000 mi then ~50,000 mi",
+        "spark_plugs": "~60,000 mi (3.6L iridium)",
+        "timing_belt_or_chain": "Timing CHAIN — no scheduled replacement",
+        "major_service_milestones": "30k filters/axle fluid (off-road); 60k plugs; 100k coolant."
+      },
+      "model_specific_note": "Off-road/water use is the differentiator: axle, differential and transfer-case fluids should be changed ~every 30,000 mi (or after any water crossing) — Rubicon has 4 separate fluid points. These gear-oil items are the model's defining maintenance, not the engine.",
+      "source": "Jeep owner's manual / Mopar maintenance schedule",
+      "confidence": "high"
+    },
+    {
+      "make": "Subaru",
+      "model": "Outback",
+      "years": "2020-2024 (6th gen)",
+      "engine_note": "2.5L FB25 boxer NA or 2.4L FA24 turbo; 0W-20 synthetic; Lineartronic CVT",
+      "intervals": {
+        "oil_change": "Every 6,000 mi / 6 mo; severe sooner",
+        "tire_rotation": "Every 6,000 mi / 6 mo (AWD wants even tread)",
+        "brake_fluid": "Every 3 yr / ~30,000 mi",
+        "engine_air_filter": "~30,000 mi",
+        "cabin_air_filter": "~12,000-30,000 mi or annually",
+        "transmission_fluid": "CVT 'fill for life' (no leaks); many indies change ~60,000-100,000 mi as insurance",
+        "coolant": "First ~137,500 mi / 11 yr, then per schedule (Subaru Super Coolant)",
+        "spark_plugs": "Every 60,000 mi (NA); turbo similar/sooner",
+        "timing_belt_or_chain": "Timing CHAIN (FB/FA engines) — no scheduled replacement. (Older EJ-series used a belt ~105k — not these years.)",
+        "major_service_milestones": "30k filters/brake fluid; 60k plugs; ~100k+ coolant; CVT fluid proactively."
+      },
+      "model_specific_note": "AWD makes consistent tire rotation and matched tread depth critical — mismatch can damage the CVT/center diff. Older oil-consumption complaints largely addressed in FB/FA engines but worth monitoring.",
+      "source": "Subaru owner's/maintenance booklet",
+      "confidence": "high"
+    },
+    {
+      "make": "Hyundai",
+      "model": "Elantra",
+      "years": "2021-2024 (CN7 7th gen)",
+      "engine_note": "2.0L Smartstream NA, 1.6L hybrid or 1.6T N-Line; 0W-20 synthetic; IVT (CVT) or DCT",
+      "intervals": {
+        "oil_change": "Every 7,500 mi / 12 mo normal; severe 3,750 mi / 6 mo",
+        "tire_rotation": "Every 7,500 mi",
+        "brake_fluid": "Replace ~every 2-3 yr; inspect at services",
+        "engine_air_filter": "~30,000 mi (severe ~15,000 mi)",
+        "cabin_air_filter": "~12,000-15,000 mi",
+        "transmission_fluid": "IVT (CVT) inspect / no normal-interval service; DCT (N-Line) fluid inspected ~96,000 mi",
+        "coolant": "First 120,000 mi / 10 yr, then every ~24,000-30,000 mi",
+        "spark_plugs": "~96,000 mi (Smartstream 2.0); 1.6T sooner",
+        "timing_belt_or_chain": "Timing CHAIN — no scheduled replacement",
+        "major_service_milestones": "30k filters; ~96k plugs + DCT fluid check; 120k coolant."
+      },
+      "model_specific_note": "Coolant's first interval is long (120k) but then drops sharply (~24k-30k) — easy to miss the second cycle. On-time, documented oil changes matter for Hyundai warranty given the brand's engine-recall history.",
+      "source": "Hyundai owner's manual / HyundaiUSA maintenance schedule",
+      "confidence": "high"
+    },
+    {
+      "make": "Mazda",
+      "model": "CX-5",
+      "years": "2017-2024 (KF gen)",
+      "engine_note": "2.5L SKYACTIV-G NA or 2.5L Turbo; 0W-20 synthetic; 6-speed conventional auto (no CVT)",
+      "intervals": {
+        "oil_change": "Every 5,000 mi / 6 mo (shorter than rivals)",
+        "tire_rotation": "Every 5,000-7,500 mi",
+        "brake_fluid": "Every ~2-3 yr (time-based)",
+        "engine_air_filter": "~30,000-40,000 mi",
+        "cabin_air_filter": "~15,000-30,000 mi or annually",
+        "transmission_fluid": "Conventional 6AT — inspect/replace ~60,000 mi (not 'lifetime' CVT)",
+        "coolant": "FL-22 first ~120,000 mi / 10 yr then every ~60,000 mi",
+        "spark_plugs": "NA 2.5: ~75,000 mi; 2.5 TURBO: ~40,000 mi (notably short)",
+        "timing_belt_or_chain": "Timing CHAIN — no scheduled replacement",
+        "major_service_milestones": "30k filters; 60k trans fluid + (turbo) plugs; 75k NA plugs; 120k coolant."
+      },
+      "model_specific_note": "Two differentiators vs CVT rivals: (1) a CONVENTIONAL automatic, so normal ATF service applies; (2) the 2.5 TURBO needs spark plugs at ~40k — much sooner than the NA's 75k. Mazda's 5,000-mi oil interval is shorter than most.",
+      "source": "Mazda owner's manual / maintenance schedule",
+      "confidence": "high"
+    },
+    {
+      "make": "Tesla",
+      "model": "Model 3",
+      "years": "2017-2024 (EV — no engine maintenance)",
+      "engine_note": "Battery-electric. NO oil, oil filter, spark plugs, timing component, or transmission fluid service.",
+      "intervals": {
+        "oil_change": "N/A — electric vehicle, no engine oil",
+        "tire_rotation": "Every 6,250 mi (or when tread-depth difference is at least 2/32 in)",
+        "brake_fluid": "Test for contamination every 4 yr, replace as needed",
+        "engine_air_filter": "N/A (no engine)",
+        "cabin_air_filter": "Replace every 2 yr",
+        "transmission_fluid": "N/A — single-speed gearbox, no scheduled owner service",
+        "coolant": "Battery/motor coolant — no fixed owner interval; very long life",
+        "spark_plugs": "N/A — electric",
+        "timing_belt_or_chain": "N/A — electric, no timing components",
+        "major_service_milestones": "No fixed mileage 'major service.' Key items: tire rotation 6,250 mi, cabin filter 2 yr, brake-fluid test 4 yr, A/C desiccant 6 yr (pre-heat-pump cars), winter caliper service annually."
+      },
+      "model_specific_note": "EV-specific: (1) A/C desiccant bag every 6 yr on 2017-2023 cars WITHOUT a heat pump. (2) In salted/winter regions, clean and lubricate brake calipers every 12 mo / 12,500 mi (regen means brakes are used little and can seize). (3) Tires wear faster from instant torque + weight — rotation discipline matters more than on a gas car.",
+      "source": "Tesla Support 'Vehicle Maintenance'; Model 3 owner's manual",
+      "confidence": "high"
+    },
+    {
+      "make": "Volkswagen",
+      "model": "Jetta",
+      "years": "2019-2024 (MK7 / A7)",
+      "engine_note": "1.4L TSI turbo (base), 1.5L TSI late, or 2.0T GLI; VW 508 00 / 0W-20 synthetic",
+      "intervals": {
+        "oil_change": "~10,000 mi / 12 mo with 508-spec synthetic; many owners do ~5,000-7,500 mi on the turbo",
+        "tire_rotation": "Every ~10,000 mi / with oil service",
+        "brake_fluid": "Every ~2-3 yr (VW: ~3 yr then 2 yr)",
+        "engine_air_filter": "~30,000-40,000 mi",
+        "cabin_air_filter": "~20,000 mi / annually",
+        "transmission_fluid": "8-speed auto fluid service ~80,000 mi; GLI DSG (DQ381) fluid ~40,000 mi",
+        "coolant": "VW G13 long-life — very long interval (~10 yr / check level)",
+        "spark_plugs": "TSI plugs ~40,000 mi (notably short — turbo)",
+        "timing_belt_or_chain": "1.4L TSI uses a TIMING BELT (interference) — replace ~60,000-80,000 mi, verify by build. (2.0T GLI uses a chain.)",
+        "major_service_milestones": "40k plugs (+ belt check); 60-80k timing belt (1.4T); 80k auto trans service; DSG fluid 40k (GLI)."
+      },
+      "model_specific_note": "Belt vs chain is the headline: the base 1.4 TSI is BELT-driven and interference — a missed belt = engine damage, and the interval is short (~60k) vs chain-driven Japanese rivals. The 2.0T GLI uses a chain. Plugs are also short (~40k). This makes the Jetta meaningfully higher-maintenance than its segment peers.",
+      "source": "VW maintenance schedule; timingbeltinfo.com (1.4 TSI = belt, interference)",
+      "confidence": "medium"
+    }
+  ],
+  "universal": [
+    {
+      "fact": "Full-synthetic oil typically lasts 7,500-10,000 mi / 12 mo, but turbo and direct-injection engines do better at 5,000-7,500 mi",
+      "why": "synthetic resists thermal breakdown longer; turbos run hotter and DI engines suffer fuel dilution, so shorter intervals protect them."
+    },
+    {
+      "fact": "Rotate tires every 5,000-7,500 mi",
+      "why": "front and rear tires wear at different rates; rotation evens wear, extends tire life, and is essential on AWD to avoid drivetrain strain."
+    },
+    {
+      "fact": "Replace brake fluid every 2-3 years regardless of mileage",
+      "why": "brake fluid is hygroscopic — it absorbs water, which lowers its boiling point and corrodes ABS/brake parts, hurting braking when hot or wet."
+    },
+    {
+      "fact": "Follow the SEVERE schedule if you drive short trips, in cold/dusty/hot climates, in stop-and-go, or tow",
+      "why": "those conditions are physically harder on oil, fluids and filters than highway cruising — and they describe most real drivers."
+    },
+    {
+      "fact": "Most cars since ~2010 use a timing CHAIN (no scheduled replacement); timing BELTS (replace ~60,000-105,000 mi) survive mainly on some VW/Audi and older engines",
+      "why": "a snapped belt on an interference engine destroys the engine, so on belt cars the interval is non-negotiable — but most modern owners don't have a belt at all."
+    },
+    {
+      "fact": "Don't trust 'lifetime' transmission/CVT fluid — change it proactively (CVT ~30,000-60,000 mi, conventional auto ~60,000-100,000 mi)",
+      "why": "transmission fluid degrades with heat; 'lifetime' often means the life of the warranty, and a fluid change is far cheaper than a transmission."
+    },
+    {
+      "fact": "Engine coolant is long-life (often first change ~100,000-150,000 mi), then repeats on a SHORTER cycle",
+      "why": "long-life coolants protect ~10 yr first, but the corrosion inhibitors deplete, so later intervals are much shorter and easy to forget."
+    },
+    {
+      "fact": "Replace the cabin air filter ~every 15,000-30,000 mi or yearly, and the engine air filter ~every 30,000 mi",
+      "why": "a clogged engine filter hurts airflow/economy; a clogged cabin filter weakens A/C/heat airflow and lets allergens in — both are cheap, high-satisfaction services."
+    }
+  ]
+}
